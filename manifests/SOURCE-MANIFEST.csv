@@ -52,3 +52,4 @@ Creator-Hub-Live-CHL,e077ce094387e6d27e2297e6b4501725ba2d5f6c,"database/tests/ve
 Creator-Hub-Live-CHL,e077ce094387e6d27e2297e6b4501725ba2d5f6c,"docs/DATABASE.md","sources/Creator-Hub-Live-CHL/docs/DATABASE.md",2d6d3cf43b15dcc14afc4f3bf620a3ca2d2ad4e8,1393,MIGRATED_SHA_MATCH
 Creator-Hub-Live-CHL,e077ce094387e6d27e2297e6b4501725ba2d5f6c,"tests/migration-static-check.mjs","sources/Creator-Hub-Live-CHL/tests/migration-static-check.mjs",9fe453596fd9bbe13e042887929ba1fbfe65bdc1,4012,MIGRATED_SHA_MATCH
 Creator-Hub-Live-CHL,e077ce094387e6d27e2297e6b4501725ba2d5f6c,"verification/verify_payment_gift_schema.sql","sources/Creator-Hub-Live-CHL/verification/verify_payment_gift_schema.sql",eeb849851fdb63e798e88d74531367e157075c9e,582,MIGRATED_SHA_MATCH
+Creator-Hub-Live-CHL,e077ce094387e6d27e2297e6b4501725ba2d5f6c,"","upstream/Creator-Hub-Live-CHL",,,PINNED_SUBMODULE
